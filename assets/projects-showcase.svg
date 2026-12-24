@@ -1,0 +1,141 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 440" width="100%" role="img" aria-label="Animated Holographic Flagship Project Blueprints">
+  <defs>
+    <linearGradient id="p-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#050A14" />
+      <stop offset="100%" stop-color="#0B1324" />
+    </linearGradient>
+    <filter id="p-glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="3.5" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+      .mono { font-family: ui-monospace, "SF Mono", Menlo, Monaco, Consolas, monospace; }
+      @keyframes ecg {
+        0% { stroke-dashoffset: 260; }
+        100% { stroke-dashoffset: 0; }
+      }
+      .ecg-line {
+        stroke-dasharray: 180 80;
+        animation: ecg 2.6s linear infinite;
+      }
+      @keyframes wireflow {
+        0% { stroke-dashoffset: 40; }
+        100% { stroke-dashoffset: 0; }
+      }
+      .wire-line {
+        stroke-dasharray: 6 6;
+        animation: wireflow 2s linear infinite;
+      }
+    </style>
+  </defs>
+
+  <!-- ==================== CARD 1: PROJECT FORESIGHT (ML Demand Forecasting) ==================== -->
+  <rect x="8" y="8" width="465" height="204" rx="14" fill="url(#p-bg)" stroke="#00F5D4" stroke-opacity="0.5" stroke-width="1.4" />
+  <rect x="24" y="22" width="174" height="20" rx="6" fill="#062229" stroke="#00F5D4" stroke-opacity="0.5" stroke-width="1" />
+  <text x="111" y="35.5" text-anchor="middle" class="mono" font-size="10" font-weight="700" fill="#00F5D4">BLUEPRINT // 01-ML-FORECAST</text>
+
+  <circle cx="442" cy="32" r="4" fill="#30D158" filter="url(#p-glow)">
+    <animate attributeName="opacity" values="1;0.25;1" dur="1.4s" repeatCount="indefinite" />
+  </circle>
+  <text x="430" y="35.5" text-anchor="end" class="mono" font-size="9.5" font-weight="700" fill="#6EE7B7">SKU ENGINE LIVE</text>
+
+  <text x="24" y="66" class="sans" font-size="17" font-weight="800" fill="#F8FAFC">Project Foresight &#8226; Demand AI</text>
+  <text x="24" y="84" class="sans" font-size="12.5" font-weight="600" fill="#38BDF8">AI-Powered Sales &amp; Inventory Intelligence Platform</text>
+
+  <rect x="24" y="96" width="433" height="46" rx="8" fill="#030710" stroke="#162338" stroke-width="1" />
+  <path d="M 32 130 L 90 124 L 140 128 L 195 114 L 250 118 L 310 106 L 370 110 L 448 100"
+        fill="none" stroke="#00F5D4" stroke-opacity="0.2" stroke-width="1.5" />
+  <path d="M 32 130 L 90 124 L 140 128 L 195 114 L 250 118 L 310 106 L 370 110 L 448 100"
+        fill="none" stroke="#00F5D4" stroke-width="2" stroke-linecap="round" class="ecg-line" filter="url(#p-glow)" />
+
+  <text x="24" y="164" class="sans" font-size="12" fill="#CBD5E1">Predicts SKU-level demand across horizons, detects stockout</text>
+  <text x="24" y="181" class="sans" font-size="12" fill="#CBD5E1">&amp; overstock risks early with interactive Streamlit analytics.</text>
+  <text x="24" y="200" class="mono" font-size="10.5" fill="#67E8F9">PYTHON &#183; PANDAS &#183; SCIKIT-LEARN &#183; EXCEL &#183; STREAMLIT</text>
+
+
+  <!-- ==================== CARD 2: RENTY (iOS Rental App) ==================== -->
+  <rect x="487" y="8" width="465" height="204" rx="14" fill="url(#p-bg)" stroke="#F05138" stroke-opacity="0.5" stroke-width="1.4" />
+  <rect x="503" y="22" width="168" height="20" rx="6" fill="#29100B" stroke="#F05138" stroke-opacity="0.5" stroke-width="1" />
+  <text x="587" y="35.5" text-anchor="middle" class="mono" font-size="10" font-weight="700" fill="#FB923C">BLUEPRINT // 02-IOS-RENTY</text>
+
+  <circle cx="921" cy="32" r="4" fill="#F05138" filter="url(#p-glow)">
+    <animate attributeName="opacity" values="1;0.25;1" dur="1.8s" repeatCount="indefinite" />
+  </circle>
+  <text x="909" y="35.5" text-anchor="end" class="mono" font-size="9.5" font-weight="700" fill="#FDA4AF">SWIFTUI ACTIVE</text>
+
+  <text x="503" y="66" class="sans" font-size="17" font-weight="800" fill="#F8FAFC">Renty &#8226; AI Rental iOS App</text>
+  <text x="503" y="84" class="sans" font-size="12.5" font-weight="600" fill="#FDBA74">Smart Owner-Renter Platform with Real-Time Sync</text>
+
+  <rect x="503" y="96" width="433" height="46" rx="8" fill="#030710" stroke="#2D1510" stroke-width="1" />
+  <g transform="translate(719, 119)">
+    <line x1="-160" y1="0" x2="160" y2="0" stroke="#F05138" stroke-opacity="0.3" stroke-width="1.4" class="wire-line" />
+    <circle cx="-120" cy="0" r="6" fill="#F05138" filter="url(#p-glow)" />
+    <circle cx="120" cy="0" r="6" fill="#00F5D4" filter="url(#p-glow)" />
+    <text x="0" y="4" text-anchor="middle" class="mono" font-size="10.5" font-weight="700" fill="#FDBA74">SWIFTUI &#8596; REST API &#8596; MYSQL</text>
+  </g>
+
+  <text x="503" y="164" class="sans" font-size="12" fill="#CBD5E1">Native iOS rental app connecting property owners &amp; renters</text>
+  <text x="503" y="181" class="sans" font-size="12" fill="#CBD5E1">with real-time messaging, PHP/MySQL backend &amp; AI workflows.</text>
+  <text x="503" y="200" class="mono" font-size="10.5" fill="#FDBA74">SWIFT &#183; SWIFTUI &#183; XCODE &#183; PHP &#183; MYSQL &#183; AI</text>
+
+
+  <!-- ==================== CARD 3: SAFE CAR (IEEE ICICSCS-2026) ==================== -->
+  <rect x="8" y="228" width="465" height="204" rx="14" fill="url(#p-bg)" stroke="#A855F7" stroke-opacity="0.5" stroke-width="1.4" />
+  <rect x="24" y="242" width="174" height="20" rx="6" fill="#1B0A2E" stroke="#A855F7" stroke-opacity="0.5" stroke-width="1" />
+  <text x="111" y="255.5" text-anchor="middle" class="mono" font-size="10" font-weight="700" fill="#C084FC">BLUEPRINT // 03-IEEE-EDGE</text>
+
+  <circle cx="442" cy="252" r="4" fill="#A855F7" filter="url(#p-glow)">
+    <animate attributeName="opacity" values="1;0.25;1" dur="1.6s" repeatCount="indefinite" />
+  </circle>
+  <text x="430" y="255.5" text-anchor="end" class="mono" font-size="9.5" font-weight="700" fill="#D8B4FE">ICICSCS-2026</text>
+
+  <text x="24" y="286" class="sans" font-size="17" font-weight="800" fill="#F8FAFC">Safe Car &#8226; Edge AI Vision</text>
+  <text x="24" y="304" class="sans" font-size="12.5" font-weight="600" fill="#D8B4FE">IEEE Bangalore Section Accepted Research Paper</text>
+
+  <rect x="24" y="316" width="433" height="46" rx="8" fill="#030710" stroke="#24113B" stroke-width="1" />
+  <g transform="translate(240, 339)">
+    <rect x="-175" y="-12" width="90" height="24" rx="5" fill="#140B24" stroke="#A855F7" stroke-width="1" />
+    <text x="-130" y="3.5" text-anchor="middle" class="mono" font-size="9.5" font-weight="700" fill="#D8B4FE">CNN + YOLO</text>
+    <line x1="-80" y1="0" x2="-35" y2="0" stroke="#00F5D4" stroke-width="1.5" class="wire-line" />
+    <rect x="-32" y="-12" width="90" height="24" rx="5" fill="#071B24" stroke="#00F5D4" stroke-width="1" />
+    <text x="13" y="3.5" text-anchor="middle" class="mono" font-size="9.5" font-weight="700" fill="#67E8F9">EDGE MOBILE</text>
+    <line x1="62" y1="0" x2="105" y2="0" stroke="#FF2E63" stroke-width="1.5" class="wire-line" />
+    <rect x="108" y="-12" width="70" height="24" rx="5" fill="#240916" stroke="#FF2E63" stroke-width="1" />
+    <text x="143" y="3.5" text-anchor="middle" class="mono" font-size="9.5" font-weight="700" fill="#FDA4AF">DAMAGE</text>
+  </g>
+
+  <text x="24" y="384" class="sans" font-size="12" fill="#CBD5E1">Sustainable Edge AI mobile app for automated vehicle damage</text>
+  <text x="24" y="401" class="sans" font-size="12" fill="#CBD5E1">detection using a hybrid CNN-YOLO architecture.</text>
+  <text x="24" y="420" class="mono" font-size="10.5" fill="#D8B4FE">HYBRID CNN-YOLO &#183; EDGE AI &#183; COMPUTER VISION &#183; IEEE</text>
+
+
+  <!-- ==================== CARD 4: ZIDIO ANALYTICS & BI ==================== -->
+  <rect x="487" y="228" width="465" height="204" rx="14" fill="url(#p-bg)" stroke="#38BDF8" stroke-opacity="0.5" stroke-width="1.4" />
+  <rect x="503" y="242" width="168" height="20" rx="6" fill="#081828" stroke="#38BDF8" stroke-opacity="0.5" stroke-width="1" />
+  <text x="587" y="255.5" text-anchor="middle" class="mono" font-size="10" font-weight="700" fill="#38BDF8">BLUEPRINT // 04-BI-STACK</text>
+
+  <circle cx="921" cy="252" r="4" fill="#38BDF8" filter="url(#p-glow)">
+    <animate attributeName="opacity" values="1;0.25;1" dur="1.5s" repeatCount="indefinite" />
+  </circle>
+  <text x="909" y="255.5" text-anchor="end" class="mono" font-size="9.5" font-weight="700" fill="#7DD3FC">KPI TELEMETRY</text>
+
+  <text x="503" y="286" class="sans" font-size="17" font-weight="800" fill="#F8FAFC">Enterprise BI &amp; ML Pipeline</text>
+  <text x="503" y="304" class="sans" font-size="12.5" font-weight="600" fill="#7DD3FC">Zidio Development Pvt. Ltd. &#8226; Data Science Internship</text>
+
+  <rect x="503" y="316" width="433" height="46" rx="8" fill="#030710" stroke="#0C2238" stroke-width="1" />
+  <g transform="translate(525, 348)">
+    <rect x="0" y="-12" width="18" height="14" rx="2" fill="#38BDF8" opacity="0.65" />
+    <rect x="26" y="-20" width="18" height="22" rx="2" fill="#00F5D4" opacity="0.8" />
+    <rect x="52" y="-16" width="18" height="18" rx="2" fill="#A855F7" opacity="0.75" />
+    <rect x="78" y="-26" width="18" height="28" rx="2" fill="#00F5D4" filter="url(#p-glow)" />
+    <text x="122" y="-6" class="mono" font-size="10.5" font-weight="700" fill="#7DD3FC">SQL &#8594; EDA &#8594; ML &#8594; POWER BI</text>
+  </g>
+
+  <text x="503" y="384" class="sans" font-size="12" fill="#CBD5E1">End-to-end data cleaning, SQL extraction, ML evaluation</text>
+  <text x="503" y="401" class="sans" font-size="12" fill="#CBD5E1">and executive Power BI / Excel KPI reporting dashboards.</text>
+  <text x="503" y="420" class="mono" font-size="10.5" fill="#7DD3FC">PYTHON &#183; SQL &#183; POWER BI &#183; DAX &#183; EXCEL</text>
+</svg>
