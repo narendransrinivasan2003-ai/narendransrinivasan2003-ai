@@ -1,16 +1,16 @@
-<!-- Profile Banner -->
+<!-- Animated Profile Banner -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1e1b4b,100:7c3aed&height=220&section=header&text=Narendran%20Srinivasan&fontSize=44&fontColor=f8fafc&fontAlignY=38&desc=Data%20Scientist%20%26%20Analyst%20%7C%20AI%20Enthusiast%20%7C%20Python%20Developer&descSize=18&descColor=cbd5e1&descAlignY=60&animation=fadeIn" alt="Narendran Srinivasan Banner" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:090d16,35:0f172a,70:3b0764,100:7c3aed&height=230&section=header&text=Narendran%20Srinivasan&fontSize=46&fontColor=f8fafc&fontAlignY=36&desc=Data%20Scientist%20%26%20Analyst%20%7C%20AI%20Enthusiast%20%7C%20Python%20Developer&descSize=18&descColor=cbd5e1&descAlignY=58&animation=twinkling" alt="Narendran Srinivasan Banner" width="100%" />
 </div>
 
-<!-- Animated Typing Intro -->
+<!-- Animated Typing Hero Intro -->
 <div align="center">
   <a href="https://linkedin.com/in/Narendran-srinivasan">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=3000&pause=1000&color=A855F7&center=true&vCenter=true&multiline=false&width=760&height=45&lines=Transforming+Raw+Data+into+Actionable+Business+Insights;Building+Predictive+Models+%26+AI-Powered+Applications;MCA+Candidate+%7C+Python+%7C+SQL+%7C+ML+%7C+Power+BI+%7C+GenAI" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&duration=2800&pause=900&color=A855F7&center=true&vCenter=true&multiline=false&width=780&height=44&lines=Transforming+Raw+Data+into+Actionable+Business+Insights;Building+Predictive+Models+%26+AI-Powered+Applications;Python+%7C+SQL+%7C+Machine+Learning+%7C+Power+BI+%7C+Generative+AI" alt="Animated Role Introduction" />
   </a>
 </div>
 
-<!-- Quick Contact & Profile Badges -->
+<!-- Quick Contact & Live Profile Counter Badges -->
 <div align="center">
   <a href="https://linkedin.com/in/Narendran-srinivasan">
     <img src="https://img.shields.io/badge/LinkedIn-Narendran%20Srinivasan-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
@@ -22,13 +22,22 @@
     <img src="https://img.shields.io/badge/Phone-%2B91%207603867104-1E293B?style=for-the-badge&logo=whatsapp&logoColor=white" alt="Phone" />
   </a>
   <img src="https://img.shields.io/badge/Location-Chennai%2C%20India-0F172A?style=for-the-badge&logo=googlemaps&logoColor=A855F7" alt="Location" />
+  <img src="https://komarev.com/ghpvc/?username=narendransrinivasan2003-ai&color=7c3aed&style=for-the-badge&label=PROFILE+VIEWS" alt="Profile Views" />
 </div>
 
 <br />
 
----
+<!-- Animated Gradient Divider -->
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,50:7c3aed,100:0d1117&height=3&animation=scaleIn" alt="Section Divider" width="100%" />
+</div>
 
 ## About Me
+
+<!-- Animated Terminal Status Line -->
+<div align="left">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&duration=3200&pause=1200&color=38BDF8&vCenter=true&width=720&height=30&lines=%3E+Currently+pursuing+MCA+(2025-2027)+%7C+92%25+Aggregate;%3E+Focus%3A+Predictive+Modeling%2C+Demand+Forecasting+%26+GenAI;%3E+Open+to+Data+Science%2C+Data+Analytics+%26+AI+Engineering+Roles" alt="Terminal Status" />
+</div>
 
 I am a detail-oriented **Data Analyst** and aspiring **Data Scientist** with hands-on experience in **Python, SQL, Machine Learning, Data Visualization, Business Intelligence, and Generative AI**.
 
@@ -41,7 +50,10 @@ I enjoy transforming raw data into meaningful insights, developing predictive mo
 | **Core Domains** | Predictive Modeling, Demand Forecasting, BI Dashboards, Generative AI |
 | **Languages** | English, Tamil, Telugu, Kannada |
 
----
+<!-- Animated Gradient Divider -->
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,50:7c3aed,100:0d1117&height=3&animation=scaleIn" alt="Section Divider" width="100%" />
+</div>
 
 ## Technical Skills
 
@@ -107,7 +119,10 @@ I enjoy transforming raw data into meaningful insights, developing predictive mo
   </tr>
 </table>
 
----
+<!-- Animated Gradient Divider -->
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,50:7c3aed,100:0d1117&height=3&animation=scaleIn" alt="Section Divider" width="100%" />
+</div>
 
 ## Professional Experience
 
@@ -121,7 +136,10 @@ I enjoy transforming raw data into meaningful insights, developing predictive mo
 - Created interactive dashboards using **Excel** and **Power BI** for KPI tracking and reporting.
 - Presented data-driven findings and collaborated closely with cross-functional team members.
 
----
+<!-- Animated Gradient Divider -->
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,50:7c3aed,100:0d1117&height=3&animation=scaleIn" alt="Section Divider" width="100%" />
+</div>
 
 ## Featured Projects
 
@@ -129,7 +147,7 @@ I enjoy transforming raw data into meaningful insights, developing predictive mo
   <tr>
     <td width="50%" valign="top">
       <h3>PROJECT FORESIGHT</h3>
-      <p><strong>AI-Powered Demand &amp; Inventory Intelligence Platform</strong></p>
+      <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=13&duration=2600&pause=1000&color=A855F7&vCenter=true&width=380&height=24&lines=AI-Powered+Demand+%26+Inventory+Intelligence;SKU-Level+Forecasting+%26+Risk+Detection" alt="Project Foresight Tagline" />
       <p>
         <img src="https://img.shields.io/badge/Python-0F172A?style=flat-square&logo=python&logoColor=3776AB" alt="Python" />
         <img src="https://img.shields.io/badge/Pandas-1E1B4B?style=flat-square&logo=pandas&logoColor=white" alt="Pandas" />
@@ -152,7 +170,7 @@ I enjoy transforming raw data into meaningful insights, developing predictive mo
     </td>
     <td width="50%" valign="top">
       <h3>RENTY</h3>
-      <p><strong>AI-Powered Rental Management &amp; Communication iOS Application</strong></p>
+      <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=13&duration=2600&pause=1000&color=38BDF8&vCenter=true&width=380&height=24&lines=AI-Powered+Rental+Management+iOS+App;Smart+Owner-Renter+Communication" alt="Renty Tagline" />
       <p>
         <img src="https://img.shields.io/badge/Swift-0F172A?style=flat-square&logo=swift&logoColor=F05138" alt="Swift" />
         <img src="https://img.shields.io/badge/SwiftUI-0F172A?style=flat-square&logo=swift&logoColor=white" alt="SwiftUI" />
@@ -178,7 +196,10 @@ I enjoy transforming raw data into meaningful insights, developing predictive mo
   </tr>
 </table>
 
----
+<!-- Animated Gradient Divider -->
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,50:7c3aed,100:0d1117&height=3&animation=scaleIn" alt="Section Divider" width="100%" />
+</div>
 
 ## Research Publication
 
@@ -220,7 +241,10 @@ I enjoy transforming raw data into meaningful insights, developing predictive mo
   </a>
 </div>
 
----
+<!-- Animated Gradient Divider -->
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,50:7c3aed,100:0d1117&height=3&animation=scaleIn" alt="Section Divider" width="100%" />
+</div>
 
 ## GitHub Analytics
 
@@ -241,7 +265,10 @@ I enjoy transforming raw data into meaningful insights, developing predictive mo
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=narendransrinivasan2003-ai&bg_color=0d1117&color=a855f7&line=7c3aed&point=f8fafc&area=true&hide_border=true" alt="GitHub Contribution Graph" width="100%" />
 </div>
 
----
+<!-- Animated Gradient Divider -->
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,50:7c3aed,100:0d1117&height=3&animation=scaleIn" alt="Section Divider" width="100%" />
+</div>
 
 ## Connect With Me
 
@@ -262,7 +289,7 @@ I enjoy transforming raw data into meaningful insights, developing predictive mo
 
 <br />
 
-<!-- Footer Banner -->
+<!-- Animated Footer Banner -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1e1b4b,100:7c3aed&height=110&section=footer" alt="Footer Banner" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:090d16,35:0f172a,70:3b0764,100:7c3aed&height=120&section=footer&animation=twinkling" alt="Footer Banner" width="100%" />
 </div>
