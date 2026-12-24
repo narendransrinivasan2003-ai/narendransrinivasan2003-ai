@@ -1,215 +1,171 @@
-<!-- Animated Profile Banner -->
-<div align="center">
-  <img src="./assets/banner.svg" alt="Narendran Srinivasan Banner" width="100%" />
-</div>
+<p align="center">
+  <img src="assets/header.svg" width="100%" alt="Narendran Srinivasan — Futuristic Neural Command HUD with Live Avatar" />
+</p>
 
-<!-- Animated Typing Hero Intro -->
-<div align="center">
-  <a href="https://linkedin.com/in/Narendran-srinivasan">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&duration=2800&pause=900&color=A855F7&center=true&vCenter=true&multiline=false&width=780&height=44&lines=Transforming+Raw+Data+into+Actionable+Business+Insights;Building+Predictive+Models+%26+AI-Powered+Applications;Python+%7C+SQL+%7C+Machine+Learning+%7C+Power+BI+%7C+Generative+AI" alt="Animated Role Introduction" />
+<p align="center">
+  <a href="https://github.com/narendransrinivasan2003-ai">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=18&duration=2600&pause=900&color=00F5D4&center=true&vCenter=true&multiline=false&width=760&height=36&lines=INITIALIZING+NS.OS+v2.6+%E2%80%94+DATA+SCIENTIST+%26+AI+ARCHITECT;TRANSFORMING+RAW+DATA+INTO+ACTIONABLE+BUSINESS+INSIGHTS+%E2%9A%A1;PYTHON+%7C+SQL+%7C+MACHINE+LEARNING+%7C+POWER+BI+%7C+GENERATIVE+AI;MCA+CANDIDATE+(92%25)+%E2%80%A2+IEEE+ICICSCS-2026+AUTHOR" alt="Animated Cybernetic Typing Headline" />
   </a>
-</div>
+</p>
 
-<!-- Quick Contact & Live Profile Counter Badges -->
-<div align="center">
-  <a href="https://linkedin.com/in/Narendran-srinivasan">
-    <img src="https://img.shields.io/badge/LinkedIn-Narendran%20Srinivasan-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+<p align="center">
+  <a href="https://narendransrinivasan2003-ai.github.io/narendransrinivasan2003-ai/">
+    <img src="https://img.shields.io/badge/Launch_Live_Web-3D_%2F_2D_Portfolio-00F5D4?style=for-the-badge&logo=vercel&logoColor=050A14&labelColor=050A14" alt="Launch Live 3D/2D Web Portfolio" />
   </a>
+  &nbsp;
+  <a href="https://github.com/narendransrinivasan2003-ai/Sales-Inventory-Demand-Forecast">
+    <img src="https://img.shields.io/badge/Flagship_ML-Project_Foresight-FACC15?style=for-the-badge&logo=python&logoColor=050A14&labelColor=050A14" alt="Project Foresight Repository" />
+  </a>
+  &nbsp;
+  <a href="https://github.com/narendransrinivasan2003-ai/Renty">
+    <img src="https://img.shields.io/badge/iOS_App-Renty-F05138?style=for-the-badge&logo=swift&logoColor=white&labelColor=050A14" alt="Renty Swift Repo" />
+  </a>
+  &nbsp;
+  <a href="https://linkedin.com/in/Narendran-srinivasan">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-00F5D4?style=for-the-badge&logo=linkedin&logoColor=050A14&labelColor=050A14" alt="LinkedIn" />
+  </a>
+  &nbsp;
   <a href="mailto:Narendransrinivasan2003@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Narendransrinivasan2003%40gmail.com-7C3AED?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+    <img src="https://img.shields.io/badge/Email-Transmit-FF2E63?style=for-the-badge&logo=gmail&logoColor=white&labelColor=050A14" alt="Email" />
   </a>
+  &nbsp;
   <a href="tel:+917603867104">
-    <img src="https://img.shields.io/badge/Phone-%2B91%207603867104-1E293B?style=for-the-badge&logo=whatsapp&logoColor=white" alt="Phone" />
+    <img src="https://img.shields.io/badge/Phone-%2B91_7603867104-38BDF8?style=for-the-badge&logo=whatsapp&logoColor=white&labelColor=050A14" alt="Phone" />
   </a>
-  <img src="https://img.shields.io/badge/Location-Chennai%2C%20India-0F172A?style=for-the-badge&logo=googlemaps&logoColor=A855F7" alt="Location" />
-  <img src="https://komarev.com/ghpvc/?username=narendransrinivasan2003-ai&color=7c3aed&style=for-the-badge&label=PROFILE+VIEWS" alt="Profile Views" />
-</div>
-
-<br />
-
-<!-- Animated Gradient Divider -->
-<div align="center">
-  <img src="./assets/divider.svg" alt="Section Divider" width="100%" />
-</div>
-
-## About Me
-
-<!-- Animated Terminal Status Line -->
-<div align="left">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&duration=3200&pause=1200&color=38BDF8&vCenter=true&width=720&height=30&lines=%3E+Currently+pursuing+MCA+(2025-2027)+%7C+92%25+Aggregate;%3E+Focus%3A+Predictive+Modeling%2C+Demand+Forecasting+%26+GenAI;%3E+Open+to+Data+Science%2C+Data+Analytics+%26+AI+Engineering+Roles" alt="Terminal Status" />
-</div>
-
-I am a detail-oriented **Data Analyst** and aspiring **Data Scientist** with hands-on experience in **Python, SQL, Machine Learning, Data Visualization, Business Intelligence, and Generative AI**.
-
-I enjoy transforming raw data into meaningful insights, developing predictive models, building interactive dashboards, and creating AI-powered applications. Currently pursuing a **Master of Computer Applications (MCA)**, I am focused on solving real-world business problems using data science and artificial intelligence.
-
-| Focus Area | Details |
-| :--- | :--- |
-| **Current Role** | MCA Candidate (2025–2027) & Aspiring Data Scientist |
-| **Location** | Chennai, Tamil Nadu, India |
-| **Core Domains** | Predictive Modeling, Demand Forecasting, BI Dashboards, Generative AI |
-| **Languages** | English, Tamil, Telugu, Kannada |
-
-<!-- Animated Gradient Divider -->
-<div align="center">
-  <img src="./assets/divider.svg" alt="Section Divider" width="100%" />
-</div>
-
-## Technical Skills
-
-### Core Stack
-
-<div align="center">
-  <img src="https://skillicons.dev/icons?i=py,r,sklearn,mysql,swift,xcode,php,git,github,vscode&theme=dark" alt="Technical Stack Icons" />
-</div>
-
-<br />
-
-### Categorized Capabilities
-
-<table>
-  <tr>
-    <td width="28%"><strong>Programming</strong></td>
-    <td>
-      <img src="https://img.shields.io/badge/Python-0F172A?style=flat-square&logo=python&logoColor=3776AB" alt="Python" />
-      <img src="https://img.shields.io/badge/SQL-0F172A?style=flat-square&logo=postgresql&logoColor=A855F7" alt="SQL" />
-      <img src="https://img.shields.io/badge/R-0F172A?style=flat-square&logo=r&logoColor=276DC3" alt="R" />
-    </td>
-  </tr>
-  <tr>
-    <td><strong>Data Science &amp; ML</strong></td>
-    <td>
-      <img src="https://img.shields.io/badge/Pandas-1E1B4B?style=flat-square&logo=pandas&logoColor=white" alt="Pandas" />
-      <img src="https://img.shields.io/badge/NumPy-1E1B4B?style=flat-square&logo=numpy&logoColor=4DABCF" alt="NumPy" />
-      <img src="https://img.shields.io/badge/Scikit--learn-1E1B4B?style=flat-square&logo=scikitlearn&logoColor=F7931E" alt="Scikit-learn" />
-      <img src="https://img.shields.io/badge/Exploratory%20Data%20Analysis-0F172A?style=flat-square" alt="EDA" />
-      <img src="https://img.shields.io/badge/Predictive%20Modelling-0F172A?style=flat-square" alt="Predictive Modelling" />
-      <img src="https://img.shields.io/badge/Demand%20Forecasting-0F172A?style=flat-square" alt="Demand Forecasting" />
-      <img src="https://img.shields.io/badge/Feature%20Engineering-0F172A?style=flat-square" alt="Feature Engineering" />
-    </td>
-  </tr>
-  <tr>
-    <td><strong>Analytics &amp; Visualization</strong></td>
-    <td>
-      <img src="https://img.shields.io/badge/Power%20BI-1E1B4B?style=flat-square&logo=powerbi&logoColor=F2C811" alt="Power BI" />
-      <img src="https://img.shields.io/badge/Advanced%20Excel-1E1B4B?style=flat-square&logo=microsoftexcel&logoColor=217346" alt="Advanced Excel" />
-      <img src="https://img.shields.io/badge/Power%20Query-0F172A?style=flat-square" alt="Power Query" />
-      <img src="https://img.shields.io/badge/Streamlit-1E1B4B?style=flat-square&logo=streamlit&logoColor=FF4B4B" alt="Streamlit" />
-      <img src="https://img.shields.io/badge/Data%20Visualization-0F172A?style=flat-square" alt="Data Visualization" />
-      <img src="https://img.shields.io/badge/KPI%20Reporting-0F172A?style=flat-square" alt="KPI Reporting" />
-    </td>
-  </tr>
-  <tr>
-    <td><strong>AI &amp; Generative AI</strong></td>
-    <td>
-      <img src="https://img.shields.io/badge/Generative%20AI-3B0764?style=flat-square" alt="Generative AI" />
-      <img src="https://img.shields.io/badge/Prompt%20Engineering-3B0764?style=flat-square" alt="Prompt Engineering" />
-      <img src="https://img.shields.io/badge/Large%20Language%20Models-3B0764?style=flat-square" alt="LLMs" />
-      <img src="https://img.shields.io/badge/ChatGPT-1E1B4B?style=flat-square&logo=openai&logoColor=white" alt="ChatGPT" />
-      <img src="https://img.shields.io/badge/Microsoft%20Copilot-1E1B4B?style=flat-square&logo=microsoft&logoColor=00A4EF" alt="Microsoft Copilot" />
-      <img src="https://img.shields.io/badge/AI--Assisted%20Data%20Analysis-0F172A?style=flat-square" alt="AI-Assisted Data Analysis" />
-    </td>
-  </tr>
-  <tr>
-    <td><strong>Databases</strong></td>
-    <td>
-      <img src="https://img.shields.io/badge/MySQL-0F172A?style=flat-square&logo=mysql&logoColor=4479A1" alt="MySQL" />
-      <img src="https://img.shields.io/badge/SQL%20Server-0F172A?style=flat-square&logo=microsoftsqlserver&logoColor=CC2927" alt="SQL Server" />
-    </td>
-  </tr>
-</table>
-
-<!-- Animated Gradient Divider -->
-<div align="center">
-  <img src="./assets/divider.svg" alt="Section Divider" width="100%" />
-</div>
-
-## Professional Experience
-
-### Data Scientist & Analyst Intern — Zidio Development Pvt. Ltd.
-**Duration:** 3 Months
-
-- Performed data cleaning and preprocessing using **Python** to ensure dataset quality and consistency.
-- Conducted Exploratory Data Analysis (EDA) using **Pandas** and **NumPy** to uncover trends and anomalies.
-- Built and evaluated machine learning models using **Scikit-learn**.
-- Wrote **SQL** queries to extract, aggregate, and analyze business insights from relational data.
-- Created interactive dashboards using **Excel** and **Power BI** for KPI tracking and reporting.
-- Presented data-driven findings and collaborated closely with cross-functional team members.
-
-<!-- Animated Gradient Divider -->
-<div align="center">
-  <img src="./assets/divider.svg" alt="Section Divider" width="100%" />
-</div>
-
-## Featured Projects
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>PROJECT FORESIGHT</h3>
-      <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=13&duration=2600&pause=1000&color=A855F7&vCenter=true&width=380&height=24&lines=AI-Powered+Demand+%26+Inventory+Intelligence;SKU-Level+Forecasting+%26+Risk+Detection" alt="Project Foresight Tagline" />
-      <p>
-        <img src="https://img.shields.io/badge/Python-0F172A?style=flat-square&logo=python&logoColor=3776AB" alt="Python" />
-        <img src="https://img.shields.io/badge/Pandas-1E1B4B?style=flat-square&logo=pandas&logoColor=white" alt="Pandas" />
-        <img src="https://img.shields.io/badge/Scikit--learn-1E1B4B?style=flat-square&logo=scikitlearn&logoColor=F7931E" alt="Scikit-learn" />
-        <img src="https://img.shields.io/badge/Excel-0F172A?style=flat-square&logo=microsoftexcel&logoColor=217346" alt="Excel" />
-        <img src="https://img.shields.io/badge/Streamlit-1E1B4B?style=flat-square&logo=streamlit&logoColor=FF4B4B" alt="Streamlit" />
-      </p>
-      <ul>
-        <li>AI-powered demand forecasting platform for inventory optimization.</li>
-        <li>Predicts SKU-level product demand across time horizons.</li>
-        <li>Identifies stockout and overstock risks early.</li>
-        <li>Provides interactive analytics dashboards for stakeholders.</li>
-        <li>Supports intelligent inventory planning and data-backed business decisions.</li>
-      </ul>
-      <p>
-        <a href="https://github.com/narendransrinivasan2003-ai/PROJECT-FORESIGHT-PLACEHOLDER">
-          <img src="https://img.shields.io/badge/Repository-Add%20Repo%20Link-7C3AED?style=flat-square&logo=github&logoColor=white" alt="Project Foresight Repository Placeholder" />
-        </a>
-      </p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>RENTY</h3>
-      <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=13&duration=2600&pause=1000&color=38BDF8&vCenter=true&width=380&height=24&lines=AI-Powered+Rental+Management+iOS+App;Smart+Owner-Renter+Communication" alt="Renty Tagline" />
-      <p>
-        <img src="https://img.shields.io/badge/Swift-0F172A?style=flat-square&logo=swift&logoColor=F05138" alt="Swift" />
-        <img src="https://img.shields.io/badge/SwiftUI-0F172A?style=flat-square&logo=swift&logoColor=white" alt="SwiftUI" />
-        <img src="https://img.shields.io/badge/Xcode-1E1B4B?style=flat-square&logo=xcode&logoColor=147EFB" alt="Xcode" />
-        <img src="https://img.shields.io/badge/PHP-1E1B4B?style=flat-square&logo=php&logoColor=777BB4" alt="PHP" />
-        <img src="https://img.shields.io/badge/MySQL-0F172A?style=flat-square&logo=mysql&logoColor=4479A1" alt="MySQL" />
-        <img src="https://img.shields.io/badge/REST%20API-3B0764?style=flat-square" alt="REST API" />
-        <img src="https://img.shields.io/badge/AI%20Integration-3B0764?style=flat-square" alt="AI Integration" />
-      </p>
-      <ul>
-        <li>Developed an AI-powered iOS rental management application.</li>
-        <li>Connects property owners and renters on a unified platform.</li>
-        <li>Implemented real-time communication features between parties.</li>
-        <li>Integrated AI-powered capabilities to enhance user workflows.</li>
-        <li>Designed intuitive, responsive mobile interfaces with SwiftUI.</li>
-      </ul>
-      <p>
-        <a href="https://github.com/narendransrinivasan2003-ai/RENTY-PLACEHOLDER">
-          <img src="https://img.shields.io/badge/Repository-Add%20Repo%20Link-7C3AED?style=flat-square&logo=github&logoColor=white" alt="Renty Repository Placeholder" />
-        </a>
-      </p>
-    </td>
-  </tr>
-</table>
-
-<!-- Animated Gradient Divider -->
-<div align="center">
-  <img src="./assets/divider.svg" alt="Section Divider" width="100%" />
-</div>
-
-## Research Publication
-
-> **Safe Car: A Sustainable Edge AI Mobile Application for Vehicle Damage Detection Using Hybrid CNN-YOLO**
->
-> Accepted for presentation at **ICICSCS-2026** *(IEEE Bangalore Section)*
+  &nbsp;
+  <img src="https://komarev.com/ghpvc/?username=narendransrinivasan2003-ai&label=SIGNALS&color=A855F7&style=for-the-badge&labelColor=050A14" alt="Profile Views" />
+</p>
 
 ---
 
-## Education
+<h2 align="center">🌌 LIVE 3D &amp; 2D GITHUB UNIVERSE (AUTO-SYNCED FROM LIVE API)</h2>
+
+<p align="center">
+  <sub>Pulled automatically from <code>@narendransrinivasan2003-ai</code>'s live GitHub repositories every 6 hours via GitHub Actions &bull; <a href="https://narendransrinivasan2003-ai.github.io/narendransrinivasan2003-ai/"><b>Open Interactive 3D / 2D Web Universe &rarr;</b></a></sub>
+</p>
+
+<p align="center">
+  <img src="assets/live-3d-universe.svg" width="100%" alt="Live 3D Isometric GitHub Repository Universe" />
+</p>
+
+<p align="center">
+  <img src="assets/live-2d-blueprint.svg" width="100%" alt="Live 2D Architectural Repository Matrix" />
+</p>
+
+---
+
+<h2 align="center">⚡ NEURAL TELEMETRY &amp; CAREER CORE</h2>
+
+<p align="center">
+  <img src="assets/mission-hud.svg" width="100%" alt="Animated Cybernetic Career Telemetry Deck" />
+</p>
+
+<details>
+<summary><b>🛰️ Expand Mission Dossier — 30-Second Recruiter &amp; Engineering Brief</b></summary>
+<br />
+
+- **Data Science &amp; Analytics Experience (`Zidio Development Pvt. Ltd.`):** Executed data cleaning, preprocessing, Exploratory Data Analysis (Pandas, NumPy), **Scikit-learn** predictive modeling, **SQL** querying, and executive **Excel &amp; Power BI** KPI dashboards.
+- **Core Stack &amp; BI Mastery:** **Python, SQL, R, Pandas, NumPy, Scikit-learn, Power BI, Power Query, DAX, Advanced Excel, Streamlit, MySQL, SQL Server**.
+- **AI, GenAI &amp; Edge Vision:** Building **LLM &amp; Prompt Engineering** workflows and authored **Safe Car** *(Hybrid CNN-YOLO Edge AI for Vehicle Damage Detection)*, accepted at **ICICSCS-2026 (IEEE Bangalore Section)**.
+- **Academic Excellence &amp; Credentials:** Pursuing **MCA (2025–2027, 92% Aggregate)** at Saveetha College of Liberal Arts and Science, Chennai &bull; **Data Analytics Training** (Besant Technologies) &bull; **Power BI Workshop**.
+- **Location &amp; Languages:** Chennai, Tamil Nadu, India &bull; Fluent in **English, Tamil, Telugu, Kannada**.
+
+</details>
+
+---
+
+<h2 align="center">🛸 HOLOGRAPHIC FLAGSHIP BLUEPRINTS</h2>
+
+<p align="center">
+  <img src="assets/projects-showcase.svg" width="100%" alt="Animated 4-Card Flagship Blueprints — Project Foresight, Renty, Safe Car Edge AI, Zidio BI Pipeline" />
+</p>
+
+<table width="100%">
+<tr>
+<td width="50%" valign="top">
+  <h3>📈 Project Foresight &bull; Demand Intelligence</h3>
+  <p>AI-powered demand forecasting platform predicting <b>SKU-level product demand</b> across time horizons, detecting stockout and overstock risks early with interactive <b>Streamlit</b> dashboards.</p>
+  <details>
+    <summary><b>Inspect Architecture Specs</b></summary>
+    <ul>
+      <li><b>Forecasting Engine:</b> Python, Pandas, and Scikit-learn time-series &amp; regression models</li>
+      <li><b>Risk Telemetry:</b> Automated early-warning flags for SKU stockouts and overstocking</li>
+      <li><b>BI Interface:</b> Interactive Excel &amp; Streamlit analytics for inventory decision-making</li>
+    </ul>
+  </details>
+  <br />
+  <a href="https://github.com/narendransrinivasan2003-ai/Sales-Inventory-Demand-Forecast">
+    <img src="https://img.shields.io/badge/Open_ML_Codebase-Project_Foresight-00F5D4?style=for-the-badge&logo=python&logoColor=050A14&labelColor=050A14" alt="Open Project Foresight Repository" />
+  </a>
+</td>
+<td width="50%" valign="top">
+  <h3>🏠 Renty &bull; AI Rental iOS Platform</h3>
+  <p>Native <b>Swift &amp; SwiftUI</b> rental management iOS application connecting property owners and renters with real-time messaging, <b>PHP/MySQL</b> sync, and AI-enhanced workflows.</p>
+  <details>
+    <summary><b>Inspect Architecture Specs</b></summary>
+    <ul>
+      <li><b>iOS Client:</b> Responsive SwiftUI views built in Xcode with REST API networking</li>
+      <li><b>Backend Sync:</b> PHP &amp; MySQL database powering listings, bookings, and chat</li>
+      <li><b>AI Integration:</b> Smart assistant capabilities streamlining owner-renter workflows</li>
+    </ul>
+  </details>
+  <br />
+  <a href="https://github.com/narendransrinivasan2003-ai/Renty">
+    <img src="https://img.shields.io/badge/Open_Swift_Codebase-Renty-F05138?style=for-the-badge&logo=swift&logoColor=white&labelColor=050A14" alt="Open Renty Repository" />
+  </a>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+  <h3>🚗 Safe Car &bull; IEEE ICICSCS-2026 Research</h3>
+  <p>Accepted research paper at <b>ICICSCS-2026 (IEEE Bangalore Section)</b>: <i>Safe Car: A Sustainable Edge AI Mobile Application for Vehicle Damage Detection Using Hybrid CNN-YOLO</i>.</p>
+  <details>
+    <summary><b>Inspect Architecture Specs</b></summary>
+    <ul>
+      <li><b>Hybrid Vision Pipeline:</b> Combines CNN feature extraction with YOLO object detection</li>
+      <li><b>Edge AI Deployment:</b> Optimized for sustainable, low-latency mobile inference</li>
+      <li><b>Publication:</b> Accepted for presentation at IEEE Bangalore Section ICICSCS-2026</li>
+    </ul>
+  </details>
+  <br />
+  <img src="https://img.shields.io/badge/IEEE_Accepted-ICICSCS_2026-A855F7?style=for-the-badge&logo=ieee&logoColor=white&labelColor=050A14" alt="IEEE ICICSCS-2026" />
+</td>
+<td width="50%" valign="top">
+  <h3>📊 Enterprise BI &amp; ML Pipeline (Zidio)</h3>
+  <p>End-to-end analytics workflow executed during Data Scientist &amp; Analyst Internship at <b>Zidio Development Pvt. Ltd.</b> — from raw SQL extraction to <b>Power BI</b> KPI dashboards.</p>
+  <details>
+    <summary><b>Inspect Architecture Specs</b></summary>
+    <ul>
+      <li><b>Data Engineering:</b> Python preprocessing, Pandas/NumPy EDA, and relational SQL queries</li>
+      <li><b>Modeling:</b> Supervised ML model training &amp; evaluation with Scikit-learn</li>
+      <li><b>Reporting:</b> Interactive Power BI &amp; Excel dashboards for stakeholder KPI tracking</li>
+    </ul>
+  </details>
+  <br />
+  <a href="https://github.com/narendransrinivasan2003-ai?tab=repositories">
+    <img src="https://img.shields.io/badge/Explore_Repos-GitHub_Archive-38BDF8?style=for-the-badge&logo=github&logoColor=white&labelColor=050A14" alt="Explore Repositories" />
+  </a>
+</td>
+</tr>
+</table>
+
+---
+
+<h2 align="center">🧬 ANIMATED TECH CORE &amp; ARSENAL</h2>
+
+<p align="center">
+  <img src="assets/tech-orbit.svg" width="100%" alt="Animated Neural Tech Pipeline" />
+</p>
+
+<p align="center">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=py,r,sklearn,mysql,swift,xcode,php,git,github,vscode&theme=dark" alt="Data Science, AI, and Development Stack" />
+  </a>
+</p>
+
+<details>
+<summary><b>📋 Expand Education, Certifications &amp; Coding Platforms</b></summary>
+<br />
 
 | Degree / Qualification | Institution | Duration | Score |
 | :--- | :--- | :--- | :--- |
@@ -217,79 +173,86 @@ I enjoy transforming raw data into meaningful insights, developing predictive mo
 | **Bachelor of Commerce (B.Com)** | Chennai National Arts and Science College, Chennai | 2021 – 2024 | **68%** |
 | **Class XII – CBSE** | Vivekananda Vidya Kala Ashram, Tiruvallur | 2020 – 2021 | **75%** |
 
----
-
-## Certifications & Achievements
-
 - **Data Analytics Training** — Besant Technologies
 - **Power BI Workshop** — Data Modeling, DAX, and Dashboard Design
 - **Research Paper Acceptance** — ICICSCS-2026 (IEEE Bangalore Section)
 
+</details>
+
 ---
 
-## Coding & Practice Platforms
+<h2 align="center">🌌 3D CONTRIBUTION SKYLINE &amp; NEURAL SNAKE</h2>
 
-<div align="left">
-  <a href="https://www.hackerrank.com/profile/YOUR_HACKERRANK_HANDLE">
-    <img src="https://img.shields.io/badge/HackerRank-Profile-0F172A?style=for-the-badge&logo=hackerrank&logoColor=00EA64" alt="HackerRank Placeholder" />
-  </a>
-  <a href="https://leetcode.com/u/YOUR_LEETCODE_HANDLE">
-    <img src="https://img.shields.io/badge/LeetCode-Profile-0F172A?style=for-the-badge&logo=leetcode&logoColor=FFA116" alt="LeetCode Placeholder" />
-  </a>
-  <a href="https://www.w3schools.com/">
-    <img src="https://img.shields.io/badge/W3Schools-Practice-0F172A?style=for-the-badge&logo=w3schools&logoColor=04AA6D" alt="W3Schools" />
-  </a>
-</div>
+<p align="center">
+  <sub>Live GitHub Actions telemetry &mdash; auto-rendered daily into interactive vector animations.</sub>
+</p>
 
-<!-- Animated Gradient Divider -->
-<div align="center">
-  <img src="./assets/divider.svg" alt="Section Divider" width="100%" />
-</div>
+<p align="center">
+  <img src="./profile-3d-contrib/profile-night-rainbow.svg" width="100%" alt="3D Contribution Skyline" />
+</p>
 
-## GitHub Analytics
+<p align="center">
+  <img src="https://raw.githubusercontent.com/narendransrinivasan2003-ai/narendransrinivasan2003-ai/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Animated Contribution Grid Snake" />
+</p>
 
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=narendransrinivasan2003-ai&show_icons=true&hide_border=true&bg_color=0d1117&title_color=a855f7&icon_color=7c3aed&text_color=e2e8f0" alt="Narendran Srinivasan GitHub Stats" height="175" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=narendransrinivasan2003-ai&layout=compact&hide_border=true&bg_color=0d1117&title_color=a855f7&text_color=e2e8f0" alt="Most Used Languages" height="175" />
-</div>
+---
 
-<br />
+<h2 align="center">📡 LIVE SYSTEM METRICS</h2>
 
-<div align="center">
-  <img src="https://streak-stats.demolab.com?user=narendransrinivasan2003-ai&hide_border=true&background=0d1117&stroke=1e293b&ring=a855f7&fire=7c3aed&currStreakNum=f8fafc&sideNums=f8fafc&currStreakLabel=a855f7&sideLabels=cbd5e1&dates=94a3b8" alt="GitHub Contribution Streak" />
-</div>
+<p align="center">
+  <img src="https://github-stats-extended.vercel.app/api?username=narendransrinivasan2003-ai&show_icons=true&bg_color=050A14&title_color=00F5D4&text_color=E2E8F0&icon_color=FF2E63&border_color=1E293B&border_radius=12" width="49%" alt="GitHub Stats" />
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=narendransrinivasan2003-ai&layout=compact&bg_color=050A14&title_color=00F5D4&text_color=E2E8F0&border_color=1E293B&border_radius=12" width="44%" alt="Top Languages" />
+</p>
 
-<br />
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=narendransrinivasan2003-ai&hide_border=false&border=1E293B&background=050A14&ring=00F5D4&fire=FF2E63&currStreakNum=F8FAFC&sideNums=f8fafc&currStreakLabel=00F5D4&sideLabels=38BDF8&dates=64748B&border_radius=12" width="56%" alt="GitHub Streak" />
+</p>
 
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=narendransrinivasan2003-ai&bg_color=0d1117&color=a855f7&line=7c3aed&point=f8fafc&area=true&hide_border=true" alt="GitHub Contribution Graph" width="100%" />
-</div>
+<p align="center">
+  <img src="assets/quote.svg" width="100%" alt="Data & AI Manifesto Quote" />
+</p>
 
-<!-- Animated Gradient Divider -->
-<div align="center">
-  <img src="./assets/divider.svg" alt="Section Divider" width="100%" />
-</div>
+---
 
-## Connect With Me
+<h2 align="center">🔗 ESTABLISH CONNECTION</h2>
 
-<div align="center">
+<p align="center">
+  Open for <b>Data Scientist</b>, <b>Data Analyst</b>, and <b>AI / ML Engineering</b> roles.<br />
+  Let's turn complex data into intelligent, high-impact products.
+</p>
+
+<table align="center">
+<tr>
+<td align="center" width="210">
   <a href="https://linkedin.com/in/Narendran-srinivasan">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+    <img src="https://skillicons.dev/icons?i=linkedin" width="52" height="52" alt="LinkedIn" />
+    <br /><br />
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-00F5D4?style=for-the-badge&logo=linkedin&logoColor=050A14&labelColor=050A14" alt="LinkedIn" />
   </a>
+  <br />
+  <sub><b>Professional Network</b></sub>
+</td>
+<td align="center" width="210">
+  <a href="https://github.com/narendransrinivasan2003-ai?tab=repositories">
+    <img src="https://skillicons.dev/icons?i=github" width="52" height="52" alt="GitHub" />
+    <br /><br />
+    <img src="https://img.shields.io/badge/GitHub-Explore-A855F7?style=for-the-badge&logo=github&logoColor=white&labelColor=050A14" alt="GitHub" />
+  </a>
+  <br />
+  <sub><b>Repositories &amp; Code</b></sub>
+</td>
+<td align="center" width="210">
   <a href="mailto:Narendransrinivasan2003@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Send%20Message-7C3AED?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+    <img src="https://skillicons.dev/icons?i=gmail" width="52" height="52" alt="Gmail" />
+    <br /><br />
+    <img src="https://img.shields.io/badge/Email-Transmit-FF2E63?style=for-the-badge&logo=gmail&logoColor=white&labelColor=050A14" alt="Email" />
   </a>
-  <a href="https://github.com/narendransrinivasan2003-ai">
-    <img src="https://img.shields.io/badge/GitHub-Follow-1E1B4B?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  </a>
-  <a href="tel:+917603867104">
-    <img src="https://img.shields.io/badge/Phone-%2B91%207603867104-0F172A?style=for-the-badge&logo=phone&logoColor=A855F7" alt="Phone" />
-  </a>
-</div>
+  <br />
+  <sub><b>Narendransrinivasan2003@gmail.com</b></sub>
+</td>
+</tr>
+</table>
 
-<br />
-
-<!-- Animated Footer Banner -->
-<div align="center">
-  <img src="./assets/footer.svg" alt="Footer Banner" width="100%" />
-</div>
+<p align="center">
+  <img src="assets/footer.svg" width="100%" alt="Animated Plasma Wave Footer" />
+</p>
