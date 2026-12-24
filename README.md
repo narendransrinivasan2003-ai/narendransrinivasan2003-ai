@@ -1,6 +1,6 @@
 <!-- Animated Profile Banner -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:090d16,35:0f172a,70:3b0764,100:7c3aed&height=230&section=header&text=Narendran%20Srinivasan&fontSize=46&fontColor=f8fafc&fontAlignY=36&desc=Data%20Scientist%20%26%20Analyst%20%7C%20AI%20Enthusiast%20%7C%20Python%20Developer&descSize=18&descColor=cbd5e1&descAlignY=58&animation=twinkling" alt="Narendran Srinivasan Banner" width="100%" />
+  <img src="./assets/banner.svg" alt="Narendran Srinivasan Banner" width="100%" />
 </div>
 
 <!-- Animated Typing Hero Intro -->
@@ -29,7 +29,7 @@
 
 <!-- Animated Gradient Divider -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,50:7c3aed,100:0d1117&height=3&animation=scaleIn" alt="Section Divider" width="100%" />
+  <img src="./assets/divider.svg" alt="Section Divider" width="100%" />
 </div>
 
 ## About Me
@@ -52,7 +52,7 @@ I enjoy transforming raw data into meaningful insights, developing predictive mo
 
 <!-- Animated Gradient Divider -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,50:7c3aed,100:0d1117&height=3&animation=scaleIn" alt="Section Divider" width="100%" />
+  <img src="./assets/divider.svg" alt="Section Divider" width="100%" />
 </div>
 
 ## Technical Skills
@@ -121,7 +121,7 @@ I enjoy transforming raw data into meaningful insights, developing predictive mo
 
 <!-- Animated Gradient Divider -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,50:7c3aed,100:0d1117&height=3&animation=scaleIn" alt="Section Divider" width="100%" />
+  <img src="./assets/divider.svg" alt="Section Divider" width="100%" />
 </div>
 
 ## Professional Experience
@@ -138,7 +138,7 @@ I enjoy transforming raw data into meaningful insights, developing predictive mo
 
 <!-- Animated Gradient Divider -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,50:7c3aed,100:0d1117&height=3&animation=scaleIn" alt="Section Divider" width="100%" />
+  <img src="./assets/divider.svg" alt="Section Divider" width="100%" />
 </div>
 
 ## Featured Projects
@@ -198,7 +198,7 @@ I enjoy transforming raw data into meaningful insights, developing predictive mo
 
 <!-- Animated Gradient Divider -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,50:7c3aed,100:0d1117&height=3&animation=scaleIn" alt="Section Divider" width="100%" />
+  <img src="./assets/divider.svg" alt="Section Divider" width="100%" />
 </div>
 
 ## Research Publication
@@ -243,7 +243,7 @@ I enjoy transforming raw data into meaningful insights, developing predictive mo
 
 <!-- Animated Gradient Divider -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,50:7c3aed,100:0d1117&height=3&animation=scaleIn" alt="Section Divider" width="100%" />
+  <img src="./assets/divider.svg" alt="Section Divider" width="100%" />
 </div>
 
 ## GitHub Analytics
@@ -267,7 +267,7 @@ I enjoy transforming raw data into meaningful insights, developing predictive mo
 
 <!-- Animated Gradient Divider -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,50:7c3aed,100:0d1117&height=3&animation=scaleIn" alt="Section Divider" width="100%" />
+  <img src="./assets/divider.svg" alt="Section Divider" width="100%" />
 </div>
 
 ## Connect With Me
@@ -291,5 +291,5 @@ I enjoy transforming raw data into meaningful insights, developing predictive mo
 
 <!-- Animated Footer Banner -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:090d16,35:0f172a,70:3b0764,100:7c3aed&height=120&section=footer&animation=twinkling" alt="Footer Banner" width="100%" />
+  <img src="./assets/footer.svg" alt="Footer Banner" width="100%" />
 </div>
